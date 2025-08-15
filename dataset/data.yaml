@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['Celtic FC training kit', 'Acne Studios jeans', 'Timberland boots']
+
+roboflow:
+  workspace: ootd-kvk0s
+  project: shirt-pants-shoes-qfzsn-5vmlz
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ootd-kvk0s/shirt-pants-shoes-qfzsn-5vmlz/dataset/1

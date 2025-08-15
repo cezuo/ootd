@@ -1,0 +1,22 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+
+# YOLO outputs / datasets / caches
+runs/
+dataset/**/labels.cache
+*.cache
+*.zip
+*.avi
+*.mp4
+
+# Model weights & artifacts
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# OS noise
+.DS_Store
+Thumbs.db
